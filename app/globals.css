@@ -122,6 +122,72 @@ html.large-text { font-size: 150%; }
   @apply font-normal underline decoration-gray-600/75  dark:decoration-gray-300/75 hover:text-gray-900  dark:hover:text-white duration-200 ;
 }
 
+.md-content {
+  @apply text-base leading-8 text-gray-700 dark:text-gray-300;
+}
+
+.md-content > * + * {
+  @apply mt-4;
+}
+
+.md-content h1,
+.md-content h2,
+.md-content h3,
+.md-content h4,
+.md-content h5,
+.md-content h6 {
+  @apply font-bold text-gray-900 dark:text-gray-100;
+}
+
+.md-content h1 { @apply mt-6 text-3xl; }
+.md-content h2 { @apply mt-6 text-2xl; }
+.md-content h3 { @apply mt-5 text-xl; }
+.md-content h4 { @apply mt-5 text-lg; }
+.md-content p,
+.md-content li,
+.md-content blockquote {
+  @apply text-base leading-8;
+}
+
+.md-content strong {
+  @apply font-semibold text-gray-900 dark:text-gray-100;
+}
+
+.md-content a {
+  font-weight: 400;
+  text-decoration-line: underline;
+  text-decoration-color: rgba(75, 85, 99, 0.75);
+  transition: color 200ms ease;
+}
+
+.dark .md-content a {
+  text-decoration-color: rgba(209, 250, 229, 0.75);
+}
+
+.md-content a:hover {
+  color: rgb(17, 24, 39);
+}
+
+.dark .md-content a:hover {
+  color: rgb(255, 255, 255);
+}
+
+.md-content ul,
+.md-content ol {
+  @apply my-4 pl-6;
+}
+
+.md-content ul { @apply list-disc; }
+.md-content ol { @apply list-decimal; }
+
+.md-content img {
+  @apply my-6 rounded-md border border-gray-300/60 dark:border-gray-700;
+}
+
+.md-content blockquote {
+  @apply my-6 border-l-2 border-gray-400/70 pl-4 italic text-gray-600 dark:border-gray-500 dark:text-gray-300;
+}
+
 /* Slowly rotating gradient background overlay (simple, reusable) */
 @keyframes spin-slow {
   to { transform: rotate(360deg); }

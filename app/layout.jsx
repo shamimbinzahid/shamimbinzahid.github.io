@@ -15,15 +15,16 @@ export const metadata = {
   description: "Product, Usability, Engineering, Design",
 };
 
+const isProduction = process.env.NODE_ENV === "production";
+
 const GoogleAnalytics = () => {
   return (
     <>
       <Script
-        async
-        strategy="lazyOnload"
-        src={"https://www.googletagmanager.com/gtag/js?id=G-9RRRYEHJBK"}
+        strategy="afterInteractive"
+        src="https://www.googletagmanager.com/gtag/js?id=G-9RRRYEHJBK"
       />
-      <Script id="ga-id" strategy="lazyOnload">
+      <Script id="ga-id" strategy="afterInteractive">
         {`
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
@@ -51,10 +52,8 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${displayFont.variable}`}>
       <head>
-        <link rel="icon" href="shamim.ico" type="image/jpeg" sizes="32x32" />
+        <link rel="icon" href="/shamim.ico" type="image/jpeg" sizes="32x32" />
         <meta name="google-site-verification" content="LBVaADvhEAQ71RT5noFGfqymwq9No4ZYCQNRUMZ-KcA" />
-        <GoogleAnalytics />
-        <Clarity />
       </head>
       <body className={`${displayFont.className}`}>
         <DarkModeToggle /> 
@@ -65,6 +64,12 @@ export default function RootLayout({ children }) {
         >
           {children}
         </PageShell>
+        {isProduction && (
+          <>
+            <GoogleAnalytics />
+            <Clarity />
+          </>
+        )}
       </body>
     </html>
   );

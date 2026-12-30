@@ -49,19 +49,15 @@ export function MarkdownRenderer({ content }) {
         ul: ({ children }) => <ul className="list-disc pl-6 space-y-2">{children}</ul>,
         ol: ({ children }) => <ol className="list-decimal pl-6 space-y-2">{children}</ol>,
         li: ({ children }) => <li className="text-color-sub leading-loose">{children}</li>,
-        img: ({ src, alt, ...props }) => {
-          const safeSrc = src ? (src.startsWith("http") ? src : encodeURI(src)) : src;
-
-          return (
-            <img
-              src={safeSrc}
-              alt={alt || "Blog illustration"}
-              className="w-full rounded-md border border-color-sub/20"
-              loading="lazy"
-              {...props}
-            />
-          );
-        },
+        img: ({ src, alt, ...props }) => (
+          <img
+            src={src}
+            alt={alt || "Blog illustration"}
+            className="w-full rounded-md border border-color-sub/20"
+            loading="lazy"
+            {...props}
+          />
+        ),
         blockquote: ({ children }) => (
           <blockquote className="border-l-2 border-color-sub/30 pl-4 italic text-color-sub">
             {children}

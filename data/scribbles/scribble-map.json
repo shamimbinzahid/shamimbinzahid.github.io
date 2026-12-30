@@ -1,0 +1,26 @@
+[
+  {
+    "title": "\"But it works on my browser!\" said the convict",
+    "slug": "but-it-works-on-my-browser-said-the-convict",
+    "filepath": "data/scribbles/but-it-works-on-my-browser-said-the-convict.md",
+    "subtitle": "Have you ever visited a website that works perfectly on Chrome but seems to break on Firefox? Or noticed how Chrome on Windows acts differently from Chrome on a Mac? It can be frustrating when the same web page behaves oddly across browsers or devices.",
+    "published": true,
+    "lastEdit": "Mar 20, 2023"
+  },
+  {
+    "title": "CPU Architectural Changes Over Time and Future Possibilities",
+    "slug": "cpu-architectural-changes-over-time-and-future-possibilities",
+    "filepath": "data/scribbles/cpu-architectural-changes-over-time-and-future-possibilities.md",
+    "subtitle": "This essay was written as a Microprocessor Course assignment at the University of Dhaka. The history of central processing units is a fascinating journey filled with breakthroughs, innovation, and an evolving landscape of computing power.",
+    "published": true,
+    "lastEdit": "Jul 15, 2022"
+  },
+  {
+    "title": "The Uncomfortable Nature of Public Benches",
+    "slug": "the-uncomfortable-nature-of-public-benches",
+    "filepath": "data/scribbles/the-uncomfortable-nature-of-public-benches.md",
+    "subtitle": "Take a brief moment and compare these two scenes. At first glance, the design of the bus stop seats might seem frustrating and ironic. In a bustling city like Dhaka, why are there only two or three narrow seats while roadside pillars accommodate dozens of people?",
+    "published": true,
+    "lastEdit": "Sep 12, 2022"
+  }
+]

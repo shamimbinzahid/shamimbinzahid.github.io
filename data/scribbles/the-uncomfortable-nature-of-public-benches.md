@@ -7,11 +7,11 @@ published: true
 
 Take a brief moment and compare these two scenes,
 
-![A bus-stop bench with restrictive seating design.](/scribbles/A Bus-stop bench, designed for people to… sit.webp)
+![A bus-stop bench with restrictive seating design.](</scribbles/A Bus-stop bench, designed for people to… sit.webp>)
 
 _Figure 1: A Bus-stop bench, designed for people to... sit._
 
-![Roadside construction pillars used informally as seating.](/scribbles/A bunch of pillars left by the side of the road.webp)
+![Roadside construction pillars used informally as seating.](</scribbles/A bunch of pillars left by the side of the road.webp>)
 
 _Figure 2: A bunch of pillars left by the side of the road._
 

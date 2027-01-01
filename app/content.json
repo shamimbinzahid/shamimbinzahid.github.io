@@ -44,7 +44,7 @@
   ],
   "paragraphs": [
     {
-      "text": "I build, break, and fix things. Currently, I'm helping design scalable, usable and intelligent systems at {ajentica}. I’ve worked with startups and growing teams helping them design and build their digital products and online presence for over six years, which is just long enough to learn that {moveFastBreakFast} usually means someone (often you) has to go and fix it eventually.",
+      "text": "I love to build, break, and fix things. Currently, I'm helping design scalable, usable and intelligent systems at {ajentica}. I’ve worked with startups and growing teams helping them design and build their digital products and online presence for over six years, which is just long enough to learn that {moveFastBreakFast} usually means someone (often you) has to go and fix it eventually.",
       "links": {
         "moveFastBreakFast": {
           "label": "\"move fast and break things\"",
@@ -87,8 +87,13 @@
       "links": {}
     },
     {
-      "text": "Throughout the years, I have worked with independent founders and businesses across e-commerce, recruitment, telco, tele-medicine, ed-tech, and logistics, doing design audits, consulting, and product development. In early 2025 I joined an amazing team at a VC funded recruiting-tech startup product, Airwork AI, where I work on UX research and design and where execution and measurable outcomes matter.",
-      "links": {}
+      "text": "Throughout the years, I have worked with independent founders and businesses across e-commerce, recruitment, telco, tele-medicine, ed-tech, and logistics, doing design audits, consulting, and product development. In early 2025 I joined an amazing team at a VC funded recruiting-tech startup product, where I worked on UX research & design and where execution and measurable outcomes matter. Currently I'm helping design and build scalable, usable, and intelligent systems at {ajentica}. ",
+      "links": {
+        "ajentica": {
+          "label": "Ajentica",
+          "href": "https://ajentica.ai"
+        }
+      }
     },
     {
       "text": "I love the tiny details in everyday things. The good designs you use without thinking, and the bad ones that make you sigh. When others shrug, I ask why, which chain of decisions lead to this being produced? That curiosity drives me to design and build products, hopefully making the world slightly better with better designed \"things\".",
@@ -119,7 +124,7 @@
         },
         "instagram": {
           "label": "Instagram",
-          "href": "https://instagram.com/qwaccmaster69" 
+          "href": "https://instagram.com/qwaccmaster69"
         }
       }
     }
@@ -139,32 +144,32 @@
     }
   ],
   "navParagraphHome": {
-      "text": "checkout my {portfolio} here. Connect with me on {linkedin}, find me on {github}, or follow me on {instagram}, where I post once a year, maybe. You can find me on most social platforms as {shamemezahid}.",
-      "links": {
-        "portfolio": {
-          "label": "portfolio",
-          "href": "https://shamemezahid.github.io"
-        },
-        "linkedin": {
-          "label": "LinkedIn",
-          "href": "https://linkedin.com/in/shamemezahid"
-        },
-        "github": {
-          "label": "GitHub",
-          "href": "https://github.com/shamemezahid"
-        },
-        "instagram": {
-          "label": "Instagram",
-          "href": "https://instagram.com/qwaccmaster69" 
-        },
-        "shamemezahid": {
-          "label": "@shamemezahid",
-          "href": "https://www.google.com/search?q=%22shamemezahid%22"
-        }
+    "text": "checkout my {portfolio} here. Connect with me on {linkedin}, find me on {github}, or follow me on {instagram}, where I post once a year, maybe. You can find me on most social platforms as {shamemezahid}.",
+    "links": {
+      "portfolio": {
+        "label": "portfolio",
+        "href": "https://shamemezahid.github.io"
+      },
+      "linkedin": {
+        "label": "LinkedIn",
+        "href": "https://linkedin.com/in/shamemezahid"
+      },
+      "github": {
+        "label": "GitHub",
+        "href": "https://github.com/shamemezahid"
+      },
+      "instagram": {
+        "label": "Instagram",
+        "href": "https://instagram.com/qwaccmaster69"
+      },
+      "shamemezahid": {
+        "label": "@shamemezahid",
+        "href": "https://www.google.com/search?q=%22shamemezahid%22"
       }
-    },
-    "readMoreLabel": " Read more",
-    "readLessLabel": " Read less",
-    "footerNote": "Built in a hurry, but with ❤️ by Shamim",
+    }
+  },
+  "readMoreLabel": " Read more",
+  "readLessLabel": " Read less",
+  "footerNote": "Built in a hurry, but with ❤️ by Shamim",
   "resumeUrl": "https://drive.google.com/file/u/0/d/1DuNZqDUuYysZGSCUUP0FCWuHVcoqPjurP_Wefh22Z64/preview"
 }
